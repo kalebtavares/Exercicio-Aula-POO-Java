@@ -19,7 +19,10 @@ public class Program {
         System.out.println("price: " + product.price);
         System.out.println("quantity: " + product.quantity);
 
+        System.out.println(product);
+
         sc.close();
 
+        }
+
     }
-}
